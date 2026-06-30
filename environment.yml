@@ -1,0 +1,13 @@
+name: chemoinformatics-data-cleaning
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - rdkit
+  - pandas
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - jupyterlab
+  - notebook
+  - ipywidgets

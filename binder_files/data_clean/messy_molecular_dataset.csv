@@ -1,0 +1,17 @@
+compound_id,name,smiles,activity_value,activity_unit,comment
+C001,Ethanol,CCO,12.0,uM,valid simple molecule
+C002,Ethyl alcohol,OCC,12.5,uM,duplicate of ethanol with different SMILES
+C003,Acetic acid,CC(=O)O,850,nM,valid but unit differs
+C004,Benzene,c1ccccc1,4.3,uM,valid aromatic compound
+C005,Invalid cycloalkane,C1CC,9.1,uM,invalid ring closure
+C006,Triethylamine hydrochloride,CC[NH+](CC)CC.[Cl-],2.5,uM,salt form
+C007,Lactic acid no stereo,CC(O)C(=O)O,50,uM,stereochemistry missing
+C008,L-lactic acid,C[C@H](O)C(=O)O,48,uM,defined stereochemistry
+C009,D-lactic acid,C[C@@H](O)C(=O)O,49,uM,defined stereochemistry
+C010,Aspirin,CC(=O)Oc1ccccc1C(=O)O,1.2,uM,valid drug-like molecule
+C011,Aspirin duplicate,O=C(O)c1ccccc1OC(C)=O,1.3,uM,same as aspirin non-canonical SMILES
+C012,Caffeine,Cn1cnc2n(C)c(=O)n(C)c(=O)c12,22,uM,valid heterocycle
+C013,Missing activity,CCN,,uM,target value missing
+C014,Unit problem,CCC(=O)O,0.02,mM,activity in mM
+C015,Mixture example,CCO.CCO,10,uM,two components in one record
+C016,Paracetamol,CC(=O)Nc1ccc(O)cc1,5.1,uM,valid
