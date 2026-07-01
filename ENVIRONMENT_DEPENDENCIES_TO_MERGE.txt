@@ -1,0 +1,17 @@
+Append these packages to the existing bip26 environment.yml if they are missing:
+
+channels:
+  - conda-forge
+
+dependencies:
+  - rdkit
+  - notebook
+  - jupyterlab
+  - ipywidgets
+  - pandas
+  - numpy
+  - matplotlib
+
+Important:
+Do not blindly overwrite an existing environment.yml if it is already used by other bip26 Binder notebooks.
+Merge missing dependencies instead.
